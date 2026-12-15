@@ -1,16 +1,5 @@
 # 🏦 Banking Console Application
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Java-Programming-orange?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-Programming-orange?style=for-the-badge\&logo=openjdk\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Project-Console%20Based-blue?style=for-the-badge](https://img.shields.io/badge/Project-Console%20Based-blue?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-Completed-success?style=for-the-badge](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)" />
-\</p>
-
-\<p align="center">
-&#x20; A menu-driven Banking Management System developed using Core Java, demonstrating Object-Oriented Programming, transaction management, and file handling.
-\</p>
-
----
 
 ## 📌 About The Project
 
